@@ -1,0 +1,9 @@
+print ("zura")
+print ("miro")
+print ("data")
+print ("ana")
+print ("mate")
+print ("taia")
+
+name = "daviti"
+print(name)
