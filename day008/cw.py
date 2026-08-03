@@ -1,11 +1,19 @@
-#Data conversation არის მონაცემების ტიპების ერთმანეთთან გადაყვანა.მაგ:სტრინგის რიცხვად გადაყვანა და პირიქით
+#boolean დეტალურად არის ლოგიკური ტიპი რომელიც შეიძლება იყოს True ან False,გამოიყენება სხვადასხვა ლოგიკური ოპერაციების დროს
 
-number = "25"
-print(number)
-number = int(number)
-print(number)
+age = 10
+print(age >= 12)
 
-age = "15"
-new_age = int(age)
-print(type(new_age))
-#ეს კოდი გამოიტანს 15 და <class 'int'> რადგან ჩვენ ვაყენებთ new_age-ს რიცხვად და ვბეჭდავთ მის ტიპს
+score = 50
+print(score >= 50)
+
+knows_coding = True
+knows_english = False
+print(knows_coding and knows_english)
+
+is_sunny = True
+is_cloudy = False
+print(is_sunny or is_cloudy)
+
+secret_number = 7
+player_guess = 9
+print(player_guess == secret_number)

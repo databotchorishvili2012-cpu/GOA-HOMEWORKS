@@ -1,0 +1,66 @@
+<!-- 
+id არის უნიკალური ატრიბუტი, რომელიც HTML ელემენტს კონკრეტულ სახელს ანიჭებს.
+ერთსა და იმავე გვერდზე ერთი და იგივე id ორჯერ არ უნდა გამოვიყენოთ.
+მისი გამოყენება შეიძლება:
+1. CSS-ში კონკრეტული ელემენტის გასასტილად.
+2. JavaScript-ში ელემენტის მოსაძებნად და სამართავად.
+3. გვერდზე კონკრეტულ ადგილას გადასასვლელად (#id).
+<h1 id="title">ჩემი სათაური</h1>
+-->
+
+<!--
+label არის ტექსტი, რომელიც აღწერს ფორმის ველს (მაგალითად input-ს).
+მისი მიზანია მომხმარებელმა იცოდეს, რა ინფორმაცია უნდა შეიყვანოს.
+
+label-ს input-თან ვაკავშირებთ:
+1. label-ის for ატრიბუტში ვწერთ input-ის id-ს.
+2. input-ს ვანიჭებთ იმავე id-ს.
+
+თუ მომხმარებელი label-ზე დააჭერს, ავტომატურად აირჩევა ან გააქტიურდება შესაბამისი input.
+<label for="username">მომხმარებლის სახელი:</label>
+<input type="text" id="username">
+-->
+
+<html>
+<head>
+    <title>ფორმა</title>
+</head>
+<body>
+
+    <form>
+        <label for="name">სახელი:</label>
+        <input type="text" id="name"><br><br>
+
+        <label for="lastname">გვარი:</label>
+        <input type="text" id="lastname"><br><br>
+
+        <label for="age">ასაკი:</label>
+        <input type="number" id="age"><br><br>
+
+        <label for="color">საყვარელი ფერი:</label>
+        <input type="text" id="color"><br><br>
+
+        <button type="submit">გაგზავნა</button>
+    </form>
+
+</body>
+</html>
+
+<html>
+<head>
+    <title>შესვლა</title>
+</head>
+<body>
+
+    <form>
+        <label for="email">Email:</label>
+        <input type="email" id="email"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password"><br><br>
+
+        <button type="submit">შესვლა</button>
+    </form>
+
+</body>
+</html>
