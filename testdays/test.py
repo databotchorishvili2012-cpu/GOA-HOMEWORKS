@@ -19,5 +19,4 @@ name = input("your name:")
 for letter in ("daviti"): 
     counter+=1
     print(letter)
-print(f"თქვენს საელში არის {counter} ასო")
-
+print(f"თქვენს სახელში არის {counter} ასო")
